@@ -1,0 +1,4 @@
+.current_role
+dashboard.html
+__pycache__/
+*.pyc
